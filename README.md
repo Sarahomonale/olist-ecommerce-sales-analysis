@@ -45,4 +45,4 @@ Business questions answered with delivered orders only.
 - data/ - See data/README_data.md for Kaggle link. Original data not uploaded due to size.
 
 ## Tools
-MySQL, Excel, 
+MySQL, Excel
