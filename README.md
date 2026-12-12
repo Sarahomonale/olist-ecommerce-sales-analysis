@@ -2,7 +2,7 @@
 Brazilian e-commerce sales analysis using SQL + Excel. Total Revnue 13,221,498.11 from 96,478 delivered orders
 
 
-Brazilian e-commerce analysis using SQL + Excel.
+## Brazilian e-commerce analysis using SQL + Excel.
 Business questions answered with delivered orders only.
 
 ## KPIs
